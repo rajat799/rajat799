@@ -7,8 +7,8 @@
 </a>
 
 <p>
-  <img alt="Microsoft AI-103 exam passed" src="https://img.shields.io/badge/Microsoft%20AI--103-Passed-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-  <img alt="250+ LeetCode problems solved" src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-0E7490?style=flat-square&logo=leetcode&logoColor=white"/>
+  <a href="https://learn.microsoft.com/en-us/users/rajatmalapur-3910/credentials/e3ef8e05a45615aa?ref=https%3A%2F%2Fwww.linkedin.com%2F"><img alt="Microsoft AI-103 exam passed" src="https://img.shields.io/badge/Microsoft%20AI--103-Passed-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/rajatmalapur/"><img alt="296 LeetCode problems solved" src="https://img.shields.io/badge/LeetCode-296%20Solved-0E7490?style=flat-square&logo=leetcode&logoColor=white"/></a>
   <img alt="BCA graduate, 2026" src="https://img.shields.io/badge/BCA%20Graduate-2026-172554?style=flat-square"/>
 </p>
 
@@ -22,7 +22,7 @@ I'm Rajat, a BCA graduate from India with an interest in backend development, ap
 
 - Building document intelligence and retrieval-augmented generation (RAG) applications.
 - Exploring AI agents, backend engineering and database design.
-- Practicing data structures and algorithms in C++, with 250+ LeetCode problems solved.
+- Practicing data structures and algorithms in C++, with 296 LeetCode problems solved.
 - Open to software development and AI engineering internships and entry-level opportunities.
 
 ## Technology stack
@@ -64,11 +64,10 @@ I'm Rajat, a BCA graduate from India with an interest in backend development, ap
 
 ## Certifications & achievements
 
-- **Microsoft AI-103** — Passed the exam in October 2026.
-- **250+ LeetCode problems solved** — ongoing practice in algorithms and data structures.
+- **Microsoft AI-103** — [View my Microsoft Learn credential](https://learn.microsoft.com/en-us/users/rajatmalapur-3910/credentials/e3ef8e05a45615aa?ref=https%3A%2F%2Fwww.linkedin.com%2F)
+- **[296 LeetCode problems solved](https://leetcode.com/u/rajatmalapur/)** — [View my takeUforward progress](https://takeuforward.org/profile/rajat005)
 - **Bachelor of Computer Applications (2026)** — CGPA: 8.0/10.
 
-<!-- Add your public Microsoft Learn credential and LeetCode profile URLs here once you have verified them. -->
 
 ## Current focus
 
@@ -109,6 +108,6 @@ I'm interested in collaborating on practical AI, backend and full-stack projects
 
 <a href="https://github.com/rajat799"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-rajat799-0F172A?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<!-- Optional: add verified public LinkedIn, LeetCode or portfolio links. -->
+[LinkedIn](https://www.linkedin.com/in/rajat-malapur-32553321b/) · [LeetCode](https://leetcode.com/u/rajatmalapur/) · [takeUforward](https://takeuforward.org/profile/rajat005) · [Microsoft credential](https://learn.microsoft.com/en-us/users/rajatmalapur-3910/credentials/e3ef8e05a45615aa?ref=https%3A%2F%2Fwww.linkedin.com%2F)
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:071426,100:075985"/>
