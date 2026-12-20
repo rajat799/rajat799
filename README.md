@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img width="100%" alt="Rajat Malapur — AI and Backend Development" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071426,100:075985&text=Rajat%20Malapur&fontColor=E6F5FF&fontSize=48&fontAlignY=38&desc=AI%20%26%20Backend%20Development&descAlignY=59&descSize=19"/>
+<img width="100%"
+     src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,100:075985&height=220&section=header&text=Rajat%20Malapur&fontSize=48&fontColor=ffffff"
+     alt="Rajat Malapur" />
 
 <a href="https://github.com/rajat799">
   <img alt="Software developer, building AI-powered applications, exploring backend engineering" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1100&color=22B8CF&center=true&vCenter=true&width=600&height=55&lines=Software+Developer;Building+AI-powered+Applications;Exploring+Backend+Engineering;Learning.+Building.+Improving."/>
